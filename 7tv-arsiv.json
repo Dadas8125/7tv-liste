@@ -1,0 +1,91 @@
+{
+    "kategoriler": [
+        "Yerli",
+        "Yabancı",
+        "Dizi",
+        "Sinema",
+        "Yeşilçam"
+    ],
+    "icerikler": [
+        {
+            "id": "cc49ec97dd31cd69",
+            "ad": "Riddick | Türkçe Dublaj Macera Filmi 4K",
+            "kategori": "Yabancı",
+            "tur": "film",
+            "afis": "https://i.ytimg.com/vi/Zswv4XRN4Ls/hqdefault.jpg",
+            "yil": "",
+            "aciklama": "",
+            "link": "https://www.youtube.com/watch?v=Zswv4XRN4Ls"
+        },
+        {
+            "id": "89463189ef9b154d",
+            "ad": "Bizans Oyunları | Türk Komedi Filmi Full HD İzle",
+            "kategori": "Yerli",
+            "tur": "film",
+            "afis": "https://i.ytimg.com/vi/zcJMU7um-uk/hqdefault.jpg",
+            "yil": "",
+            "aciklama": "",
+            "link": "https://www.youtube.com/watch?v=zcJMU7um-uk"
+        },
+        {
+            "id": "c7c1df441f12b042",
+            "ad": "Son Cadı Avcısı | The Last Witch Hunter | Vin Diesel | Türkçe Dublaj Aksiyon & Macera Filmi 4K",
+            "kategori": "Yabancı",
+            "tur": "film",
+            "afis": "https://i.ytimg.com/vi/2i0B7cJ73d0/hqdefault.jpg",
+            "yil": "",
+            "aciklama": "",
+            "link": "https://www.youtube.com/watch?v=2i0B7cJ73d0"
+        },
+        {
+            "id": "943ee63c3b8a75c2",
+            "ad": "Mehmed: Fetihler Sultanı | Bölümler",
+            "kategori": "Dizi",
+            "tur": "dizi",
+            "afis": "https://i.ytimg.com/vi/Mj7iKnHjadk/hqdefault.jpg",
+            "yil": "",
+            "aciklama": "",
+            "link": "https://www.youtube.com/playlist?list=PLBCIUmhQ_R1JBaK-RfI6ScRr8RbFJuBjF"
+        },
+        {
+            "id": "e3f74470a8c8a424",
+            "ad": "Tüm Bölümler - Yeraltı",
+            "kategori": "Dizi",
+            "tur": "dizi",
+            "afis": "https://i.ytimg.com/vi/cbiCsLr8BMQ/hqdefault.jpg",
+            "yil": "",
+            "aciklama": "",
+            "link": "https://www.youtube.com/playlist?list=PLUe7tKwSTib4"
+        },
+        {
+            "id": "97b666ce2842781c",
+            "ad": "Kızılcık Şerbeti",
+            "kategori": "Dizi",
+            "tur": "dizi",
+            "afis": "https://i.ytimg.com/vi/vODVnZN6Wfo/hqdefault.jpg",
+            "yil": "",
+            "aciklama": "",
+            "link": "https://www.youtube.com/playlist?list=PLSPuiPoGZe80"
+        },
+        {
+            "id": "fa445a3bc3829a04",
+            "ad": "Tüm Bölümler - Susuz Yaz",
+            "kategori": "Dizi",
+            "tur": "dizi",
+            "afis": "https://i.ytimg.com/vi/Q9XFToIvQww/hqdefault.jpg",
+            "yil": "",
+            "aciklama": "",
+            "link": "https://www.youtube.com/playlist?list=PLSYgVxznACB4"
+        },
+        {
+            "id": "3e42ac9c2cb6407a",
+            "ad": "Daha 17",
+            "kategori": "Dizi",
+            "tur": "dizi",
+            "afis": "https://i.ytimg.com/vi/qYvM26WeYeg/hqdefault.jpg",
+            "yil": "",
+            "aciklama": "",
+            "link": "https://www.youtube.com/playlist?list=PLYvwJnJnBhNw"
+        }
+    ]
+}
