@@ -6,12 +6,13 @@
     "playlistUrl": "https://raw.githubusercontent.com/Dadas8125/7tv-liste/main/7tv.m3u",
     "groups": [
         "Ulusal",
-        "Haber",
         "Spor",
+        "Haber",
         "Çocuk",
         "Belgesel",
         "Müzik",
         "Sinema",
+        "Yeşilçam",
         "Yaşam / Dini",
         "Yerel",
         "Diğer"
