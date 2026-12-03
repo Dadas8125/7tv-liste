@@ -80,11 +80,11 @@ https://trt.daioncdn.net/trtspor-yildiz/master.m3u8?app=web&platform=trtspor
 #EXTINF:-1 tvg-chno="40" group-title="Çocuk",TRT Çocuk
 https://tv-trtcocuk.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-chno="41" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZzV_oJCOcQy4DLGcBEBycAbebVfVCdbWB1VhZ73VbKA&s=10" group-title="Yerel",Düzce Tv
-https://www.youtube.com/channel/UCB-LAXChQfeqCjl3fHhpjYw/live
+https://yayin1.canlitv.fun/canlitv/duzcetv.stream/chunklist_w268138844.m3u8?hash=362f1edb7e4c41b5add4cf35354dbbd8
 #EXTINF:-1 tvg-chno="42" group-title="Çocuk",Minika Çocuk
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk.m3u8
-#EXTINF:-1 tvg-chno="43" tvg-logo="https://oncurtvcom.teimg.com/oncurtv-com/images/banner/oncu_logo.png" group-title="Yerel",Öncü RTV
-https://edge2.taksimbilisim.com/oncurtv/bant1/chunks.m3u8?nimblesessionid=636555374
+#EXTINF:-1 tvg-chno="43" tvg-logo="https://edge2.taksimbilisim.com/oncurtv/bant1/chunks.m3u8?nimblesessionid=637666020" group-title="Yerel",Öncü RTV
+https://edge2.taksimbilisim.com/oncurtv/bant1/chunks.m3u8
 #EXTINF:-1 tvg-chno="44" group-title="Çocuk",TV4
 https://tv4-live.lg.mncdn.com/tv4_turkmedya/live_1080p3000000kbps/index.m3u8
 #EXTINF:-1 tvg-chno="45" group-title="Çocuk",TRT Diyanet Çocuk
