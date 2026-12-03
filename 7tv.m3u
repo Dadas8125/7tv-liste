@@ -2,15 +2,15 @@
 #EXTINF:-1 tvg-chno="1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/TRT_1_logo_%282021-%29.svg/960px-TRT_1_logo_%282021-%29.svg.png" group-title="Ulusal",TRT 1
 https://tv-trt1-esdai.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-chno="2" tvg-logo="https://iatv.tmgrup.com.tr/site/v2/i/atv-logo.png" group-title="Ulusal",ATV
-https://trkvz.daioncdn.net/atv/atv_1080p.m3u8?e=1796332352&st=fZP2nl7KlqiLISdTj12-tA&sid=8yyj8lhw0y6f&app=d1ce2d40-5256-4550-b02e-e73c185a314e&ce=3
+https://trkvz.daioncdn.net/atv/atv_1080p.m3u8?e=1796382596&st=9VTMQRE9FRbhl_IYMT3uNA&sid=8z0lxuuobq7l&app=d1ce2d40-5256-4550-b02e-e73c185a314e&ce=3
 #EXTINF:-1 tvg-chno="3" tvg-logo="data:image/jpeg;base64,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" group-title="Ulusal",Kanal D
 https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3
 #EXTINF:-1 tvg-chno="4" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRL3geoFhlo3QD3sE2iYmpNy6iaLeWMeqrJD6RS-uHjhg&s" group-title="Ulusal",Star TV
 https://dogus.daioncdn.net/startv/startv_720p.m3u8?app=a20ac41e-bdc3-4aa1-934d-26b484480ac9&ce=3&sid=8l4w3lst4co5
 #EXTINF:-1 tvg-chno="5" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOg1bE8gyb5e1RL3zYAx8dGVxiT369LUkh0XAXrlNxdw&s=10" group-title="Ulusal",Show TV
-https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showtv/showtv_1080p.m3u8
+https://ciner.daioncdn.net/showtv/showtv_1080p.m3u8?ex=1664766175&st=RBzhSuGauna0OGld-DJUVA&tv=1&sid=8z0lotucbit3&app=4bc856ef-4c68-4a94-bc87-37dfaaa66558&ce=3
 #EXTINF:-1 tvg-chno="6" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQa4hQ7VzoyAlKiYTXWSTd8z_StY2vdGU6XfwBoltgfGw&s=10" group-title="Ulusal",Beyaz TV
-https://beyaztv.daioncdn.net/beyaztv/beyaztv_720p.m3u8?&sid=8ywzn7d4ptpy&app=fcd5c66b-da9d-44ba-a410-4f34805c397d&ce=3
+https://beyaztv.daioncdn.net/beyaztv/beyaztv_720p.m3u8?&sid=8z0m0u65m09z&app=fcd5c66b-da9d-44ba-a410-4f34805c397d&ce=3
 #EXTINF:-1 tvg-chno="7" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvBlRheyMeihWJY0JwXldQ62uvP6HYNOY8RP56X3TlGg&s=10" group-title="Ulusal",Kanal 7
 https://kanal7-live.daioncdn.net/kanal7/kanal7.m3u8
 #EXTINF:-1 tvg-chno="8" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPaDWn-Xr5XgBHrJA_7JRlGg5_hJIhcxH4epy_NcyHKw&s=10" group-title="Ulusal",TV8
@@ -225,57 +225,55 @@ https://livetv.powerapp.com.tr/pturktaptaze/taptaze.smil/playlist.m3u8
 https://edge1.socialsmart.tv/altastv/bant1/playlist.m3u8
 #EXTINF:-1 tvg-chno="113" group-title="Yerel",Anadolu Net TV
 https://live.artidijitalmedya.com/artidijital_anadolunet/anadolunet/playlist.m3u8
-#EXTINF:-1 tvg-chno="114" group-title="Yerel",ATV Alanya
-https://cdn-alanyatv.yayin.com.tr/alanyatv/alanyatv/playlist.m3u8
-#EXTINF:-1 tvg-chno="115" group-title="Yerel",Bursa AS TV
+#EXTINF:-1 tvg-chno="114" group-title="Yerel",Bursa AS TV
 https://live.artidijitalmedya.com/artidijital_astv/astv/playlist.m3u8
-#EXTINF:-1 tvg-chno="116" group-title="Yerel",Deniz Postası TV
+#EXTINF:-1 tvg-chno="115" group-title="Yerel",Deniz Postası TV
 https://live.artidijitalmedya.com/artidijital_denizpostasi/denizpostasi/playlist.m3u8
-#EXTINF:-1 tvg-chno="117" group-title="Yerel",Diyar TV
+#EXTINF:-1 tvg-chno="116" group-title="Yerel",Diyar TV
 https://live.artidijitalmedya.com/artidijital_diyartv/diyartv/playlist.m3u8
-#EXTINF:-1 tvg-chno="118" group-title="Yerel",ETV Kayseri
+#EXTINF:-1 tvg-chno="117" group-title="Yerel",ETV Kayseri
 https://live.artidijitalmedya.com/artidijital_etv/etv/playlist.m3u8
-#EXTINF:-1 tvg-chno="119" group-title="Yerel",ETV Manisa
+#EXTINF:-1 tvg-chno="118" group-title="Yerel",ETV Manisa
 https://edge1.socialsmart.tv/manisaetv/bant1/playlist.m3u8
-#EXTINF:-1 tvg-chno="120" group-title="Yerel",Hunat TV
+#EXTINF:-1 tvg-chno="119" group-title="Yerel",Hunat TV
 https://live.artidijitalmedya.com/artidijital_hunattv/hunattv/playlist.m3u8
-#EXTINF:-1 tvg-chno="121" group-title="Yerel",İçel TV
+#EXTINF:-1 tvg-chno="120" group-title="Yerel",İçel TV
 https://edge1.socialsmart.tv/iceltv/bant1/playlist.m3u8
-#EXTINF:-1 tvg-chno="122" group-title="Yerel",Kay TV
+#EXTINF:-1 tvg-chno="121" group-title="Yerel",Kay TV
 https://live.artidijitalmedya.com/artidijital_kaytv/kaytv/playlist.m3u8
-#EXTINF:-1 tvg-chno="123" group-title="Yerel",Kent Türk TV
+#EXTINF:-1 tvg-chno="122" group-title="Yerel",Kent Türk TV
 https://live.artidijitalmedya.com/artidijital_kentturktv/kentturktv/playlist.m3u8
-#EXTINF:-1 tvg-chno="124" group-title="Yerel",Konya Olay TV
+#EXTINF:-1 tvg-chno="123" group-title="Yerel",Konya Olay TV
 https://live.artidijitalmedya.com/artidijital_konyaolaytv/konyaolaytv/playlist.m3u8
-#EXTINF:-1 tvg-chno="125" group-title="Yerel",MaviKaradeniz
+#EXTINF:-1 tvg-chno="124" group-title="Yerel",MaviKaradeniz
 https://live.artidijitalmedya.com/artidijital_mavikaradeniz/mavikaradeniz/playlist.m3u8
-#EXTINF:-1 tvg-chno="126" group-title="Yerel",Olay Türk TV Kayseri
+#EXTINF:-1 tvg-chno="125" group-title="Yerel",Olay Türk TV Kayseri
 https://live.artidijitalmedya.com/artidijital_olayturk/olayturk/playlist.m3u8
-#EXTINF:-1 tvg-chno="127" group-title="Yerel",Ton TV
+#EXTINF:-1 tvg-chno="126" group-title="Yerel",Ton TV
 https://live.artidijitalmedya.com/artidijital_tontv/tontv/playlist.m3u8
-#EXTINF:-1 tvg-chno="128" group-title="Yerel",Urfa Natik TV
+#EXTINF:-1 tvg-chno="127" group-title="Yerel",Urfa Natik TV
 https://live.artidijitalmedya.com/artidijital_urfanatiktv/urfanatiktv/playlist.m3u8
-#EXTINF:-1 tvg-chno="129" group-title="Diğer",4U TV
+#EXTINF:-1 tvg-chno="128" group-title="Diğer",4U TV
 https://hls.4utv.live/hls/stream.m3u8
-#EXTINF:-1 tvg-chno="130" group-title="Diğer",Cine 1
+#EXTINF:-1 tvg-chno="129" group-title="Diğer",Cine 1
 https://canliyayin.cine1.com.tr/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3.m3u8
-#EXTINF:-1 tvg-chno="131" group-title="Diğer",Fortuna TV
+#EXTINF:-1 tvg-chno="130" group-title="Diğer",Fortuna TV
 https://edge.taksimbilisim.com/ftvturk/bant1/playlist.m3u8
-#EXTINF:-1 tvg-chno="132" group-title="Diğer",Kayi TV
+#EXTINF:-1 tvg-chno="131" group-title="Diğer",Kayi TV
 https://mediaserver1.castpin.com/hls/kayitv/index.m3u8
-#EXTINF:-1 tvg-chno="133" group-title="Diğer",Life TV
+#EXTINF:-1 tvg-chno="132" group-title="Diğer",Life TV
 https://live.artidijitalmedya.com/artidijital_lifetv/lifetv/playlist.m3u8
-#EXTINF:-1 tvg-chno="134" group-title="Diğer",MTürk TV
+#EXTINF:-1 tvg-chno="133" group-title="Diğer",MTürk TV
 https://edge1.socialsmart.tv/muglaturk/bant1/playlist.m3u8
-#EXTINF:-1 tvg-chno="135" group-title="Diğer",Natural TV
+#EXTINF:-1 tvg-chno="134" group-title="Diğer",Natural TV
 https://edge1.socialsmart.tv/naturaltv/bant1/playlist.m3u8
-#EXTINF:-1 tvg-chno="136" group-title="Diğer",Tempo TV
+#EXTINF:-1 tvg-chno="135" group-title="Diğer",Tempo TV
 https://live.artidijitalmedya.com/artidijital_tempotv/tempotv/playlist.m3u8
-#EXTINF:-1 tvg-chno="137" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_kKB21USxEgVZCcJsgoXGh1qx1DQgSgfn6hz3r-1HDv9dI=s160-c-k-c0x00ffffff-no-rj" group-title="Yeşilçam",Gülşah Film
+#EXTINF:-1 tvg-chno="136" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_kKB21USxEgVZCcJsgoXGh1qx1DQgSgfn6hz3r-1HDv9dI=s160-c-k-c0x00ffffff-no-rj" group-title="Yeşilçam",Gülşah Film
 https://www.youtube.com/channel/UCHumSHRFQ8skiHTY75sxytQ/live
-#EXTINF:-1 tvg-chno="138" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_m_vVKzWpm_LEriWFQTewLrMlSp0Et6frUrXP7qagTrpGE=s160-c-k-c0x00ffffff-no-rj" group-title="Yeşilçam",Arzu film
+#EXTINF:-1 tvg-chno="137" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_m_vVKzWpm_LEriWFQTewLrMlSp0Et6frUrXP7qagTrpGE=s160-c-k-c0x00ffffff-no-rj" group-title="Yeşilçam",Arzu film
 https://www.youtube.com/channel/UCUALYmnkEmx8vlxIbpr2gmw/live
-#EXTINF:-1 tvg-chno="139" tvg-logo="https://yt3.googleusercontent.com/0wl6DvD91ByT83wXFOxKeqt6W1vD1MfrEMo1-Gi2gDQIwcPQV8dpy0CKcB33Zm67GYQrz0AR=s160-c-k-c0x00ffffff-no-rj" group-title="Yeşilçam",Aksiyon Filmleri
+#EXTINF:-1 tvg-chno="138" tvg-logo="https://yt3.googleusercontent.com/0wl6DvD91ByT83wXFOxKeqt6W1vD1MfrEMo1-Gi2gDQIwcPQV8dpy0CKcB33Zm67GYQrz0AR=s160-c-k-c0x00ffffff-no-rj" group-title="Yeşilçam",Aksiyon Filmleri
 https://www.youtube.com/channel/UC0LzwfdVoZSQDtauDjJS8_A/live
-#EXTINF:-1 tvg-chno="140" group-title="Sinema",deneme
+#EXTINF:-1 tvg-chno="139" group-title="Ulusal",deneme
 https://www.youtube.com/watch?v=F5DEmClsMNA
