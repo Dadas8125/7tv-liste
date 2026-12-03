@@ -271,5 +271,11 @@ https://edge1.socialsmart.tv/muglaturk/bant1/playlist.m3u8
 https://edge1.socialsmart.tv/naturaltv/bant1/playlist.m3u8
 #EXTINF:-1 tvg-chno="136" group-title="Diğer",Tempo TV
 https://live.artidijitalmedya.com/artidijital_tempotv/tempotv/playlist.m3u8
-#EXTINF:-1 tvg-chno="137" group-title="Sinema",deneme
+#EXTINF:-1 tvg-chno="137" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_kKB21USxEgVZCcJsgoXGh1qx1DQgSgfn6hz3r-1HDv9dI=s160-c-k-c0x00ffffff-no-rj" group-title="Yeşilçam",Gülşah Film
 https://www.youtube.com/channel/UCHumSHRFQ8skiHTY75sxytQ/live
+#EXTINF:-1 tvg-chno="138" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_m_vVKzWpm_LEriWFQTewLrMlSp0Et6frUrXP7qagTrpGE=s160-c-k-c0x00ffffff-no-rj" group-title="Yeşilçam",Arzu film
+https://www.youtube.com/channel/UCUALYmnkEmx8vlxIbpr2gmw/live
+#EXTINF:-1 tvg-chno="139" tvg-logo="https://yt3.googleusercontent.com/0wl6DvD91ByT83wXFOxKeqt6W1vD1MfrEMo1-Gi2gDQIwcPQV8dpy0CKcB33Zm67GYQrz0AR=s160-c-k-c0x00ffffff-no-rj" group-title="Yeşilçam",Aksiyon Filmleri
+https://www.youtube.com/channel/UC0LzwfdVoZSQDtauDjJS8_A/live
+#EXTINF:-1 tvg-chno="140" group-title="Sinema",deneme
+https://www.youtube.com/channel/UCUrJDfgNd3bPB8E8OYe6_3A/live
