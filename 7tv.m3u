@@ -86,7 +86,7 @@ https://yayin1.canlitv.fun/canlitv/duzcetv.stream/playlist.m3u8?hash=6bf78e79d35
 #EXTINF:-1 tvg-chno="43" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0IXbuwkQmjSJzHCQn4DGObD0TFqCZAyH3_443nrtMfg&s=10" group-title="Yerel",Öncü RTV
 https://edge2.taksimbilisim.com/oncurtv/bant1/chunks.m3u8
 #EXTINF:-1 tvg-chno="44" tvg-logo="https://www.kardelentv.com.tr/assets/images/favicons/apple-touch-icon.png" group-title="Yerel",Kardelen Tv
-https://edge2.taksimbilisim.com/kardelentv/bant1/chunks.m3u8
+https://edge.taksimbilisim.com/kardelentv/bant1/playlist.m3u8
 #EXTINF:-1 tvg-chno="45" group-title="Çocuk",TV4
 https://tv4-live.lg.mncdn.com/tv4_turkmedya/live_1080p3000000kbps/index.m3u8
 #EXTINF:-1 tvg-chno="46" group-title="Çocuk",TRT Çocuk
@@ -267,8 +267,6 @@ https://edge.taksimbilisim.com/ftvturk/bant1/playlist.m3u8
 https://mediaserver1.castpin.com/hls/kayitv/index.m3u8
 #EXTINF:-1 tvg-chno="134" group-title="Diğer",Life TV
 https://live.artidijitalmedya.com/artidijital_lifetv/lifetv/playlist.m3u8
-#EXTINF:-1 tvg-chno="135" group-title="Diğer",MTürk TV
-https://edge2.taksimbilisim.com/muglaturk/bant1/chunks.m3u8
 #EXTINF:-1 tvg-chno="136" group-title="Diğer",Tempo TV
 https://live.artidijitalmedya.com/artidijital_tempotv/tempotv/playlist.m3u8
 #EXTINF:-1 tvg-chno="137" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_kKB21USxEgVZCcJsgoXGh1qx1DQgSgfn6hz3r-1HDv9dI=s160-c-k-c0x00ffffff-no-rj" group-title="Yeşilçam",Gülşah Film
