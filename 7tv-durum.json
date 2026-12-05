@@ -1,22 +1,30 @@
 {
-    "guncelleme": "06.12.2026 01:51",
+    "guncelleme": "06.12.2026 02:01",
     "sevenAi": "çalışıyor",
     "kanal": {
-        "yayinda": 139,
+        "yayinda": 138,
         "calisan": 138,
-        "gizli": 0
+        "gizli": 1
     },
     "arsiv": {
         "film": 792,
         "dizi": 350
     },
     "son24": {
-        "duzeltilen": 16,
+        "duzeltilen": 17,
         "yeni": 623,
         "bolum": 144,
         "logo": 40
     },
     "olaylar": [
+        {
+            "t": "06.12.2026 02:01",
+            "m": "MTürk TV: 3 kontroldür çalışmıyor, uygulamadan geçici olarak gizlendi (düzelince kendiliğinden açılır)"
+        },
+        {
+            "t": "06.12.2026 02:00",
+            "m": "Kardelen Tv: yeni link kanalın sitesinden alındı (edge.taksimbilisim.com)"
+        },
         {
             "t": "06.12.2026 01:06",
             "m": "Dizi “Hayatımın Şansı”: 1 çalışmayan bölüm listeden çıkarıldı"
@@ -68,14 +76,6 @@
         {
             "t": "06.12.2026 01:06",
             "m": "Dizi “Kıskanmak”: 1 çalışmayan bölüm listeden çıkarıldı"
-        },
-        {
-            "t": "06.12.2026 01:06",
-            "m": "Kocaeli TV: logo eklendi (kocaelitvcomtr.teimg.com)"
-        },
-        {
-            "t": "06.12.2026 00:03",
-            "m": "Dizi “Avrupa'dan Anadolu'ya: Köprüler”: 4 çalışmayan bölüm listeden çıkarıldı"
         }
     ]
 }
