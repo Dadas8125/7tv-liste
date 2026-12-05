@@ -77,26 +77,26 @@ https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web
 http://1hskrdto.rocketcdn.com/fenerbahcetv.smil/playlist.m3u8
 #EXTINF:-1 tvg-chno="39" group-title="Spor",TRT Spor Yıldız
 https://trt.daioncdn.net/trtspor-yildiz/master.m3u8?app=web&platform=trtspor
-#EXTINF:-1 tvg-chno="40" group-title="Çocuk",TRT Çocuk
-https://tv-trtcocuk.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-chno="41" tvg-logo="https://i.tmgrup.com.tr/mnka/cocuk/site/v1/i/apple-touch-icon.png" group-title="Çocuk",Minika Çocuk
-https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk.m3u8
-#EXTINF:-1 tvg-chno="42" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZzV_oJCOcQy4DLGcBEBycAbebVfVCdbWB1VhZ73VbKA&s=10" group-title="Yerel",Düzce Tv
+#EXTINF:-1 tvg-chno="40" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZzV_oJCOcQy4DLGcBEBycAbebVfVCdbWB1VhZ73VbKA&s=10" group-title="Yerel",Düzce Tv
 https://yayin1.canlitv.fun/canlitv/duzcetv.stream/playlist.m3u8?hash=6bf78e79d3591d9e63313d0fa7ca4ab0
-#EXTINF:-1 tvg-chno="43" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0IXbuwkQmjSJzHCQn4DGObD0TFqCZAyH3_443nrtMfg&s=10" group-title="Yerel",Öncü RTV
+#EXTINF:-1 tvg-chno="41" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0IXbuwkQmjSJzHCQn4DGObD0TFqCZAyH3_443nrtMfg&s=10" group-title="Yerel",Öncü RTV
 https://edge2.taksimbilisim.com/oncurtv/bant1/chunks.m3u8
-#EXTINF:-1 tvg-chno="44" group-title="Çocuk",TV4
+#EXTINF:-1 tvg-chno="42" group-title="Çocuk",TV4
 https://tv4-live.lg.mncdn.com/tv4_turkmedya/live_1080p3000000kbps/index.m3u8
+#EXTINF:-1 tvg-chno="43" group-title="Çocuk",TRT Çocuk
+https://tv-trtcocuk.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-chno="44" tvg-logo="https://i.tmgrup.com.tr/mnka/cocuk/site/v1/i/apple-touch-icon.png" group-title="Çocuk",Minika Çocuk
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk.m3u8
 #EXTINF:-1 tvg-chno="45" group-title="Çocuk",TRT Diyanet Çocuk
 https://tv-trtdiyanetcocuk.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-chno="46" tvg-logo="https://i.tmgrup.com.tr/mnka/cocuk/site/v1/i/apple-touch-icon.png" group-title="Çocuk",Minika Go
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago.m3u8
-#EXTINF:-1 tvg-chno="47" group-title="Çocuk",TRT EBA Ortaokul
-https://tv-e-okul01.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-chno="48" group-title="Çocuk",TRT Genç
-https://tv-trtgenc.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-chno="49" tvg-logo="https://zaroktv.com.tr/wp-content/uploads/2021/10/cropped-LOGO-8K-180x180.png" group-title="Ulusal",Zarok TV
+#EXTINF:-1 tvg-chno="47" tvg-logo="https://zaroktv.com.tr/wp-content/uploads/2021/10/cropped-LOGO-8K-180x180.png" group-title="Ulusal",Zarok TV
 https://zindikurmanci.zaroktv.com.tr/hls/stream.m3u8
+#EXTINF:-1 tvg-chno="48" group-title="Çocuk",TRT EBA Ortaokul
+https://tv-e-okul01.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-chno="49" group-title="Çocuk",TRT Genç
+https://tv-trtgenc.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-chno="50" group-title="Belgesel",TRT Belgesel
 https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-chno="51" tvg-logo="https://www.tgrtbelgesel.com.tr/wp-content/uploads/2022/12/TGRT_Belgesel_Bize_Ulasin.jpg" group-title="Belgesel",TGRT Belgesel TV
