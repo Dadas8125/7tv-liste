@@ -116,9 +116,9 @@ https://number1.radyotvonline.net/hls/play/number1_turk_tv.m3u8?UserCode=b989f0f
 #EXTINF:-1 tvg-chno="58" tvg-logo="https://www.powerapp.com.tr/i/favicov2/apple-icon-57x57.png?v=1052" group-title="Müzik",PowerTürk TV
 https://live.artidijitalmedya.com/artidijital_powerturktv/powerturktv/playlist.m3u8
 #EXTINF:-1 tvg-chno="59" tvg-logo="https://www.linehaber.com.tr/wp-content/uploads/2025/03/cropped-linehaber_logo-2.webp?v=1" group-title="Yerel",Line TV
-https://www.linehaber.com.tr/canli-yayin/
+https://edge2.taksimbilisim.com/linetv/bant1/chunks.m3u8
 #EXTINF:-1 tvg-chno="60" tvg-logo="https://guneydogutv.com/resimler/logo.webp" group-title="Yerel",Güneydoğu TV
-https://player.taksimbilisim.com/gtv
+https://edge2.taksimbilisim.com/gtv/bant1/chunks.m3u8
 #EXTINF:-1 tvg-chno="61" group-title="Yerel",Edessa TV
 https://canli.edessatv.com/hls/stream.m3u8
 #EXTINF:-1 tvg-chno="62" group-title="Müzik",Sat7 Türk
@@ -170,7 +170,7 @@ https://live.artidijitalmedya.com/artidijital_kanal58/kanal58/playlist.m3u8
 #EXTINF:-1 tvg-chno="85" group-title="Yerel",Kanal 15
 https://live.artidijitalmedya.com/artidijital_kanal15/kanal15/playlist.m3u8
 #EXTINF:-1 tvg-chno="86" group-title="Yerel",Kanal 32
-https://edge1.socialsmart.tv/kanal32/bant1/playlist.m3u8
+https://edge2.taksimbilisim.com/kanal32/bant1/chunks.m3u8
 #EXTINF:-1 tvg-chno="87" group-title="Yerel",TV Den
 http://canli.tvden.com.tr/hls/live.m3u8
 #EXTINF:-1 tvg-chno="88" group-title="Yerel",Pati TV
@@ -222,7 +222,7 @@ https://livetv.powerapp.com.tr/pturkslow/slow.smil/playlist.m3u8
 #EXTINF:-1 tvg-chno="111" group-title="Müzik",Power Türk Taptaze
 https://livetv.powerapp.com.tr/pturktaptaze/taptaze.smil/playlist.m3u8
 #EXTINF:-1 tvg-chno="112" group-title="Yerel",Altas TV
-https://edge1.socialsmart.tv/altastv/bant1/playlist.m3u8
+https://edge2.taksimbilisim.com/altastv/bant1/chunks.m3u8
 #EXTINF:-1 tvg-chno="113" group-title="Yerel",Anadolu Net TV
 https://live.artidijitalmedya.com/artidijital_anadolunet/anadolunet/playlist.m3u8
 #EXTINF:-1 tvg-chno="114" group-title="Yerel",Bursa AS TV
@@ -234,11 +234,11 @@ https://live.artidijitalmedya.com/artidijital_diyartv/diyartv/playlist.m3u8
 #EXTINF:-1 tvg-chno="117" group-title="Yerel",ETV Kayseri
 https://live.artidijitalmedya.com/artidijital_etv/etv/playlist.m3u8
 #EXTINF:-1 tvg-chno="118" group-title="Yerel",ETV Manisa
-https://edge1.socialsmart.tv/manisaetv/bant1/playlist.m3u8
+https://edge2.taksimbilisim.com/manisaetv/bant1/chunks.m3u8
 #EXTINF:-1 tvg-chno="119" group-title="Yerel",Hunat TV
 https://live.artidijitalmedya.com/artidijital_hunattv/hunattv/playlist.m3u8
 #EXTINF:-1 tvg-chno="120" group-title="Yerel",İçel TV
-https://edge1.socialsmart.tv/iceltv/bant1/playlist.m3u8
+https://edge2.taksimbilisim.com/iceltv/bant1/chunks.m3u8
 #EXTINF:-1 tvg-chno="121" group-title="Yerel",Kay TV
 https://live.artidijitalmedya.com/artidijital_kaytv/kaytv/playlist.m3u8
 #EXTINF:-1 tvg-chno="122" group-title="Yerel",Kent Türk TV
