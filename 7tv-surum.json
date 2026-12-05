@@ -1,7 +1,7 @@
 {
-    "versionCode": 4,
-    "versionName": "1.3",
-    "apkUrl": "https://github.com/Dadas8125/7tv-liste/releases/download/v1.3/7tv-1.3.apk",
+    "versionCode": 5,
+    "versionName": "1.4",
+    "apkUrl": "https://github.com/Dadas8125/7tv-liste/releases/tag/v1.4",
     "notes": "Film & Dizi: arama, kanal grupları, yeni eklenenler, tarih sıralaması",
     "playlistUrl": "https://raw.githubusercontent.com/Dadas8125/7tv-liste/main/7tv.m3u",
     "lisansUrl": "https://sevenuydubilisim.com/7tv/lisans-api.php",
