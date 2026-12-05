@@ -165,7 +165,7 @@ https://live.artidijitalmedya.com/artidijital_ertv_new/ertv/playlist.m3u8
 https://live.artidijitalmedya.com/artidijital_kanalv/kanalv/playlist.m3u8
 #EXTINF:-1 tvg-chno="83" group-title="Yerel",Kanal 26
 https://live.artidijitalmedya.com/artidijital_kanal26/kanal26/playlist.m3u8
-#EXTINF:-1 tvg-chno="84" group-title="Yerel",Kocaeli TV
+#EXTINF:-1 tvg-chno="84" tvg-logo="https://kocaelitvcomtr.teimg.com/kocaelitv-com-tr/uploads/2025/09/kocaeli-tv-logo.svg" group-title="Yerel",Kocaeli TV
 https://edge.taksimbilisim.com/kocaelitv/bant1/playlist.m3u8
 #EXTINF:-1 tvg-chno="85" group-title="Yerel",Kanal Fırat
 https://live.artidijitalmedya.com/artidijital_kanalfirat/kanalfirat/playlist.m3u8
