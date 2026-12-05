@@ -74,7 +74,7 @@ https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8
 #EXTINF:-1 tvg-chno="37" tvg-logo="https://im.haberturk.com/assets/images/ht_logo.png" group-title="Spor",HT Spor
 https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web
 #EXTINF:-1 tvg-chno="38" group-title="Spor",FB TV
-http://1hskrdto.rocketcdn.com/fenerbahcetv.smil/playlist.m3u8
+https://fbtv.fenerbahce.org/fenerbahcetv.stream/chunklist.m3u8
 #EXTINF:-1 tvg-chno="39" group-title="Spor",TRT Spor Yıldız
 https://trt.daioncdn.net/trtspor-yildiz/master.m3u8?app=web&platform=trtspor
 #EXTINF:-1 tvg-chno="40" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZzV_oJCOcQy4DLGcBEBycAbebVfVCdbWB1VhZ73VbKA&s=10" group-title="Yerel",Düzce Tv
