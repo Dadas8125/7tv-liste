@@ -95,9 +95,9 @@ https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago.m3u8
 https://zindikurmanci.zaroktv.com.tr/hls/stream.m3u8
 #EXTINF:-1 tvg-chno="48" group-title="Çocuk",TRT EBA Ortaokul
 https://tv-e-okul01.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-chno="49" group-title="Çocuk",TRT Genç
+#EXTINF:-1 tvg-chno="49" tvg-logo="https://www.trtgenc.com.tr/favicon.png" group-title="Çocuk",TRT Genç
 https://tv-trtgenc.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-chno="50" group-title="Belgesel",TRT Belgesel
+#EXTINF:-1 tvg-chno="50" tvg-logo="https://www.trtbelgesel.com.tr/images/logo.svg" group-title="Belgesel",TRT Belgesel
 https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-chno="51" tvg-logo="https://www.tgrtbelgesel.com.tr/wp-content/uploads/2022/12/TGRT_Belgesel_Bize_Ulasin.jpg" group-title="Belgesel",TGRT Belgesel TV
 https://b01c02nl.mediatriple.net/videoonlylive/mtsxxkzwwuqtglive/broadcast_5fe462afc6a0e.smil/playlist.m3u8
