@@ -1,81 +1,81 @@
 {
-    "guncelleme": "05.12.2026 19:57",
+    "guncelleme": "05.12.2026 20:05",
     "sevenAi": "çalışıyor",
     "kanal": {
-        "yayinda": 139,
-        "calisan": 137,
-        "gizli": 0
+        "yayinda": 138,
+        "calisan": 138,
+        "gizli": 1
     },
     "arsiv": {
-        "film": 187,
-        "dizi": 380
+        "film": 792,
+        "dizi": 393
     },
     "son24": {
-        "duzeltilen": 3,
-        "yeni": 0,
+        "duzeltilen": 5,
+        "yeni": 623,
         "bolum": 24,
         "logo": 20
     },
     "olaylar": [
         {
+            "t": "05.12.2026 20:05",
+            "m": "TV8 (UCp4N3g1zcvp8WE2qJ_JKqBg): 1 yeni içerik eklendi"
+        },
+        {
+            "t": "05.12.2026 20:05",
+            "m": "NOW: yeni link kanalın sitesinden alındı (nowtv.daioncdn.net)"
+        },
+        {
+            "t": "05.12.2026 20:05",
+            "m": "ATV: 3 kontroldür çalışmıyor, uygulamadan geçici olarak gizlendi (düzelince kendiliğinden açılır)"
+        },
+        {
+            "t": "05.12.2026 20:02",
+            "m": "NOW (UCJe13zu6MyE6Oueac41KAqg): 5 yeni içerik eklendi"
+        },
+        {
+            "t": "05.12.2026 20:02",
+            "m": "STAR TV (UCsFINj3y7SjBaeUxiSdRjlA): 1 yeni içerik eklendi"
+        },
+        {
+            "t": "05.12.2026 20:02",
+            "m": "atv (UCUVZ7T_kwkxDOGFcDlFI-hg): 6 yeni içerik eklendi"
+        },
+        {
+            "t": "05.12.2026 20:01",
+            "m": "TRT Arşiv (UCQkPrgNhhdOJR3OzTdWd5lQ): 2 yeni içerik eklendi"
+        },
+        {
+            "t": "05.12.2026 20:01",
+            "m": "TRT 1 (UCvFudBDDILdDljN4VIZ4Msw): 3 yeni içerik eklendi"
+        },
+        {
+            "t": "05.12.2026 20:01",
+            "m": "AKSİYON FİLMLERİ | AKSİYON FİLMLERİ TÜRKÇE DUBLAJ: 3 yeni içerik eklendi"
+        },
+        {
+            "t": "05.12.2026 20:01",
+            "m": "TÜRKÇE DUBLAJLI FİLMLER: 102 yeni içerik eklendi"
+        },
+        {
+            "t": "05.12.2026 20:01",
+            "m": "TÜRKÇE DUBLAJLI SUÇ FİLMLERİ: 7 yeni içerik eklendi"
+        },
+        {
+            "t": "05.12.2026 20:01",
+            "m": "TÜRKÇE DUBLAJLI GERİLİM FİLMLERİ: 22 yeni içerik eklendi"
+        },
+        {
+            "t": "05.12.2026 20:01",
+            "m": "TÜRKÇE DUBLAJLI KORKU FİLMLERİ: 12 yeni içerik eklendi"
+        },
+        {
+            "t": "05.12.2026 20:01",
+            "m": "Avşar Film (UCcpY8WNM1xHPb8t2rjjZmwg): 459 yeni içerik eklendi"
+        },
+        {
             "t": "05.12.2026 19:57",
             "m": "Dizi “Hayallerinin Peşinde”: 1 çalışmayan bölüm listeden çıkarıldı"
-        },
-        {
-            "t": "05.12.2026 19:57",
-            "m": "Dizi “Yürek Çıkmazı”: 2 çalışmayan bölüm listeden çıkarıldı"
-        },
-        {
-            "t": "05.12.2026 19:57",
-            "m": "Dizi “Barbaros Hayreddin: Sultanın Fermanı”: 1 çalışmayan bölüm listeden çıkarıldı"
-        },
-        {
-            "t": "05.12.2026 19:57",
-            "m": "Dizi “Al Sancak”: 2 çalışmayan bölüm listeden çıkarıldı"
-        },
-        {
-            "t": "05.12.2026 19:57",
-            "m": "Dizi “Tek Yürek”: 2 çalışmayan bölüm listeden çıkarıldı"
-        },
-        {
-            "t": "05.12.2026 19:57",
-            "m": "Dizi “Kendi Düşen Ağlamaz”: 2 çalışmayan bölüm listeden çıkarıldı"
-        },
-        {
-            "t": "05.12.2026 19:57",
-            "m": "Dizi “Biraz Kül Biraz Duman”: 2 çalışmayan bölüm listeden çıkarıldı"
-        },
-        {
-            "t": "05.12.2026 19:57",
-            "m": "Dizi “Hayatımın Neşesi”: 1 çalışmayan bölüm listeden çıkarıldı"
-        },
-        {
-            "t": "05.12.2026 19:57",
-            "m": "Dizi “Kudüs Fatihi Selahaddin Eyyubi”: 1 çalışmayan bölüm listeden çıkarıldı"
-        },
-        {
-            "t": "05.12.2026 19:57",
-            "m": "Dizi “Kül Masalı”: 1 çalışmayan bölüm listeden çıkarıldı"
-        },
-        {
-            "t": "05.12.2026 19:57",
-            "m": "Dizi “Kara Ağaç Destanı”: 1 çalışmayan bölüm listeden çıkarıldı"
-        },
-        {
-            "t": "05.12.2026 19:57",
-            "m": "Dizi “Yaşam Başka Yerde”: 1 çalışmayan bölüm listeden çıkarıldı"
-        },
-        {
-            "t": "05.12.2026 19:57",
-            "m": "Dizi “Bir Zamanlar İstanbul”: 1 çalışmayan bölüm listeden çıkarıldı"
-        },
-        {
-            "t": "05.12.2026 19:57",
-            "m": "Dizi “Vefa Sultan”: 1 çalışmayan bölüm listeden çıkarıldı"
-        },
-        {
-            "t": "05.12.2026 19:57",
-            "m": "Dizi “Taşacak Bu Deniz”: 3 çalışmayan bölüm listeden çıkarıldı"
         }
     ]
 }
