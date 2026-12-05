@@ -8,7 +8,7 @@ https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3
 #EXTINF:-1 tvg-chno="4" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRL3geoFhlo3QD3sE2iYmpNy6iaLeWMeqrJD6RS-uHjhg&s" group-title="Ulusal",Star TV
 https://dogus.daioncdn.net/startv/startv_720p.m3u8?&sid=8l4w3lst4co5&app=a20ac41e-bdc3-4aa1-934d-26b484480ac9&ce=3
 #EXTINF:-1 tvg-chno="5" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOg1bE8gyb5e1RL3zYAx8dGVxiT369LUkh0XAXrlNxdw&s=10" group-title="Ulusal",Show TV
-https://ciner-live.ercdn.net/showtv/showtv.m3u8?e=1796512258&st=GijoPk3UHjjcS2sK52oIfw&tv=1
+https://ciner-live.ercdn.net/showtv/showtv.m3u8?e=1796515148&st=i26mLgLsf0YV2bhJRNrMaw&tv=1
 #EXTINF:-1 tvg-chno="6" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQa4hQ7VzoyAlKiYTXWSTd8z_StY2vdGU6XfwBoltgfGw&s=10" group-title="Ulusal",Beyaz TV
 https://beyaztv-live.daioncdn.net/beyaztv/beyaztv_1080p.m3u8
 #EXTINF:-1 tvg-chno="7" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvBlRheyMeihWJY0JwXldQ62uvP6HYNOY8RP56X3TlGg&s=10" group-title="Ulusal",Kanal 7
@@ -75,13 +75,13 @@ https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8
 https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web
 #EXTINF:-1 tvg-chno="38" group-title="Spor",FB TV
 http://1hskrdto.rocketcdn.com/fenerbahcetv.smil/playlist.m3u8
-#EXTINF:-1 tvg-chno="39" group-title="Spor",TRT Spor Yıldız
+#EXTINF:-1 tvg-chno="39" tvg-logo="https://cdn-s.pr.trt.com.tr/trtspor/public/svg/logo-trtspor.svg" group-title="Spor",TRT Spor Yıldız
 https://trt.daioncdn.net/trtspor-yildiz/master_1440p.m3u8?platform=trtspor&sid=8z7gjgdpioqs&app=6d14425d-4281-477b-8b74-49c40e4aa8b8&ce=2
 #EXTINF:-1 tvg-chno="40" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZzV_oJCOcQy4DLGcBEBycAbebVfVCdbWB1VhZ73VbKA&s=10" group-title="Yerel",Düzce Tv
 https://yayin1.canlitv.fun/canlitv/duzcetv.stream/playlist.m3u8?hash=6bf78e79d3591d9e63313d0fa7ca4ab0
 #EXTINF:-1 tvg-chno="41" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0IXbuwkQmjSJzHCQn4DGObD0TFqCZAyH3_443nrtMfg&s=10" group-title="Yerel",Öncü RTV
 https://edge2.taksimbilisim.com/oncurtv/bant1/chunks.m3u8
-#EXTINF:-1 tvg-chno="42" group-title="Yerel",Kardelen Tv
+#EXTINF:-1 tvg-chno="42" tvg-logo="https://www.kardelentv.com.tr/assets/images/favicons/apple-touch-icon.png" group-title="Yerel",Kardelen Tv
 https://edge2.taksimbilisim.com/kardelentv/bant1/chunks.m3u8
 #EXTINF:-1 tvg-chno="43" group-title="Çocuk",TV4
 https://tv4-live.lg.mncdn.com/tv4_turkmedya/live_1080p3000000kbps/index.m3u8
@@ -155,9 +155,9 @@ https://canli.sercemtv.com.tr/hls/0/stream.m3u8
 https://live.artidijitalmedya.com/artidijital_aksutv/aksutv/playlist.m3u8
 #EXTINF:-1 tvg-chno="78" group-title="Yerel",Sun RTV
 https://live.artidijitalmedya.com/artidijital_sunrtv/sunrtv/playlist.m3u8
-#EXTINF:-1 tvg-chno="79" group-title="Yerel",Er TV
+#EXTINF:-1 tvg-chno="79" tvg-logo="https://s.ertv.com.tr/dosya/logo/ertv-malatya-logo.png" group-title="Yerel",Er TV
 https://live.artidijitalmedya.com/artidijital_ertv_new/ertv/playlist.m3u8
-#EXTINF:-1 tvg-chno="80" group-title="Yerel",Kanal V
+#EXTINF:-1 tvg-chno="80" tvg-logo="https://kanalvcomtr.teimg.com/kanalv-com-tr/images/genel/antalya-haber-kanal-v-logo-1589359197.png" group-title="Yerel",Kanal V
 https://live.artidijitalmedya.com/artidijital_kanalv/kanalv/playlist.m3u8
 #EXTINF:-1 tvg-chno="81" group-title="Yerel",Kanal 26
 https://live.artidijitalmedya.com/artidijital_kanal26/kanal26/playlist.m3u8
