@@ -1,22 +1,26 @@
 {
-    "guncelleme": "05.12.2026 20:25",
+    "guncelleme": "05.12.2026 20:31",
     "sevenAi": "çalışıyor",
     "kanal": {
         "yayinda": 139,
         "calisan": 139,
-        "gizli": 1
+        "gizli": 0
     },
     "arsiv": {
         "film": 792,
         "dizi": 393
     },
     "son24": {
-        "duzeltilen": 6,
+        "duzeltilen": 7,
         "yeni": 623,
         "bolum": 24,
         "logo": 20
     },
     "olaylar": [
+        {
+            "t": "05.12.2026 20:31",
+            "m": "ATV: yayın geri geldi, kanal tekrar açıldı"
+        },
         {
             "t": "05.12.2026 20:05",
             "m": "TV8 (UCp4N3g1zcvp8WE2qJ_JKqBg): 1 yeni içerik eklendi"
@@ -72,10 +76,6 @@
         {
             "t": "05.12.2026 20:01",
             "m": "Avşar Film (UCcpY8WNM1xHPb8t2rjjZmwg): 459 yeni içerik eklendi"
-        },
-        {
-            "t": "05.12.2026 19:57",
-            "m": "Dizi “Hayallerinin Peşinde”: 1 çalışmayan bölüm listeden çıkarıldı"
         }
     ]
 }
