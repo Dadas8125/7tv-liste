@@ -209,9 +209,9 @@ https://live.artidijitalmedya.com/artidijital_kanal58/kanal58/playlist.m3u8
 https://live.artidijitalmedya.com/artidijital_kanal15/kanal15/playlist.m3u8
 #EXTINF:-1 tvg-chno="106" group-title="Yerel",Kanal 32
 https://edge2.taksimbilisim.com/kanal32/bant1/chunks.m3u8
-#EXTINF:-1 tvg-chno="107" group-title="Yerel",TV Den
+#EXTINF:-1 tvg-chno="107" tvg-logo="https://www.aydindenge.com.tr/media/denge/TUolmqfbupYWUDOymOenfreAjISJQPJZMLIXrvbXshdupHCh.png" group-title="Yerel",TV Den
 http://canli.tvden.com.tr/hls/live.m3u8
-#EXTINF:-1 tvg-chno="108" group-title="Yerel",Pati TV
+#EXTINF:-1 tvg-chno="108" tvg-logo="https://patitv.com.tr/wp-content/uploads/2026/10/PATI-TV-LOGO.png" group-title="Yerel",Pati TV
 https://patitv.radyotelekomtv.com:3958/live/patitvlive.m3u8
 #EXTINF:-1 tvg-chno="109" group-title="Ulusal",Show Turk
 https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showturk/showturk.m3u8
