@@ -160,7 +160,7 @@ https://edge2.taksimbilisim.com/gtv/bant1/chunks.m3u8
 #EXTINF:-1 tvg-chno="80" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0IXbuwkQmjSJzHCQn4DGObD0TFqCZAyH3_443nrtMfg&s=10" group-title="Yerel",Öncü RTV
 https://edge2.taksimbilisim.com/oncurtv/bant1/chunks.m3u8
 #EXTINF:-1 tvg-chno="81" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZzV_oJCOcQy4DLGcBEBycAbebVfVCdbWB1VhZ73VbKA&s=10" group-title="Yerel",Düzce Tv
-https://www.youtube.com/channel/UCB-LAXChQfeqCjl3fHhpjYw/live
+https://yayin1.canlitv.fun/canlitv/duzcetv.stream/chunklist_w506339794.m3u8?hash=362f1edb7e4c41b5add4cf35354dbbd8
 #EXTINF:-1 tvg-chno="82" tvg-logo="https://www.kardelentv.com.tr/assets/images/favicons/apple-touch-icon.png" group-title="Yerel",Kardelen Tv
 https://edge.taksimbilisim.com/kardelentv/bant1/playlist.m3u8
 #EXTINF:-1 tvg-chno="83" tvg-logo="https://www.edessatv.com/wp-content/uploads/2026/04/cropped-edessa-favicon-180x180.png" group-title="Yerel",Edessa TV
