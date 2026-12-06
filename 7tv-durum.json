@@ -1,5 +1,5 @@
 {
-    "guncelleme": "06.12.2026 05:21",
+    "guncelleme": "06.12.2026 05:27",
     "sevenAi": "çalışıyor",
     "kanal": {
         "yayinda": 138,
@@ -8,15 +8,51 @@
     },
     "arsiv": {
         "film": 792,
-        "dizi": 341
+        "dizi": 340
     },
     "son24": {
-        "duzeltilen": 21,
+        "duzeltilen": 18,
         "yeni": 623,
-        "bolum": 194,
-        "logo": 40
+        "bolum": 202,
+        "logo": 35
     },
     "olaylar": [
+        {
+            "t": "06.12.2026 05:26",
+            "m": "Dizi “İtiraf Et | TV8”: 32 çalışmayan bölüm listeden çıkarıldı"
+        },
+        {
+            "t": "06.12.2026 05:26",
+            "m": "Dizi “İlk Buluşma”: 1 çalışmayan bölüm listeden çıkarıldı"
+        },
+        {
+            "t": "06.12.2026 05:26",
+            "m": "Dizi “Dostumun Dünyası”: 1 çalışmayan bölüm listeden çıkarıldı"
+        },
+        {
+            "t": "06.12.2026 05:26",
+            "m": "Dizi “İyilik”: 2 çalışmayan bölüm listeden çıkarıldı"
+        },
+        {
+            "t": "06.12.2026 05:26",
+            "m": "Dizi “Anne”: 6 çalışmayan bölüm listeden çıkarıldı"
+        },
+        {
+            "t": "06.12.2026 05:26",
+            "m": "Dizi “Zahide İle Yetiş Hayata”: 46 çalışmayan bölüm listeden çıkarıldı"
+        },
+        {
+            "t": "06.12.2026 05:26",
+            "m": "Dizi “Zahide İle Yetiş Hayata”: oynatılabilen bölüm kalmadı, uygulamadan gizlendi"
+        },
+        {
+            "t": "06.12.2026 05:26",
+            "m": "Dizi “Kırgın Çiçekler | Bölümler”: 106 çalışmayan bölüm listeden çıkarıldı"
+        },
+        {
+            "t": "06.12.2026 05:26",
+            "m": "Dizi “DİĞER CANLI YAYINLAR”: 13 çalışmayan bölüm listeden çıkarıldı"
+        },
         {
             "t": "06.12.2026 04:23",
             "m": "Dizi “Diriliş Ertuğrul | TRT 1”: 19 çalışmayan bölüm listeden çıkarıldı"
@@ -40,42 +76,6 @@
         {
             "t": "06.12.2026 04:23",
             "m": "Dizi “Doğduğun Ev Kaderindir”: 92 çalışmayan bölüm listeden çıkarıldı"
-        },
-        {
-            "t": "06.12.2026 04:23",
-            "m": "Dizi “Doğduğun Ev Kaderindir”: oynatılabilen bölüm kalmadı, uygulamadan gizlendi"
-        },
-        {
-            "t": "06.12.2026 04:23",
-            "m": "Dizi “Şaşkın Bakkal 216”: 26 çalışmayan bölüm listeden çıkarıldı"
-        },
-        {
-            "t": "06.12.2026 04:23",
-            "m": "Dizi “Şaşkın Bakkal 216”: oynatılabilen bölüm kalmadı, uygulamadan gizlendi"
-        },
-        {
-            "t": "06.12.2026 04:23",
-            "m": "Dizi “Canım Annem”: 304 çalışmayan bölüm listeden çıkarıldı"
-        },
-        {
-            "t": "06.12.2026 04:23",
-            "m": "Dizi “Yazgı”: 83 çalışmayan bölüm listeden çıkarıldı"
-        },
-        {
-            "t": "06.12.2026 04:23",
-            "m": "Dizi “Yazgı”: oynatılabilen bölüm kalmadı, uygulamadan gizlendi"
-        },
-        {
-            "t": "06.12.2026 04:23",
-            "m": "Dizi “Tuzak”: 48 çalışmayan bölüm listeden çıkarıldı"
-        },
-        {
-            "t": "06.12.2026 04:23",
-            "m": "Dizi “Tuzak”: oynatılabilen bölüm kalmadı, uygulamadan gizlendi"
-        },
-        {
-            "t": "06.12.2026 04:23",
-            "m": "Dizi “Kader Karşı”: 40 çalışmayan bölüm listeden çıkarıldı"
         }
     ]
 }
