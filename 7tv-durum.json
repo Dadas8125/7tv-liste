@@ -1,5 +1,5 @@
 {
-    "guncelleme": "06.12.2026 18:30",
+    "guncelleme": "06.12.2026 18:42",
     "sevenAi": "çalışıyor",
     "kanal": {
         "yayinda": 138,
@@ -13,10 +13,18 @@
     "son24": {
         "duzeltilen": 29,
         "yeni": 0,
-        "bolum": 147,
-        "logo": 35
+        "bolum": 144,
+        "logo": 37
     },
     "olaylar": [
+        {
+            "t": "06.12.2026 18:41",
+            "m": "Euro D: logo eklendi (eurod.kanald.com.tr)"
+        },
+        {
+            "t": "06.12.2026 18:41",
+            "m": "Show Turk: logo eklendi (www.showturk.com.tr)"
+        },
         {
             "t": "06.12.2026 17:36",
             "m": "Pati TV: logo eklendi (patitv.com.tr)"
@@ -68,14 +76,6 @@
         {
             "t": "06.12.2026 16:15",
             "m": "Power TV: logo eklendi (www.powerapp.com.tr)"
-        },
-        {
-            "t": "06.12.2026 16:15",
-            "m": "Dost TV: logo eklendi (fls-a2be578f-5b0c-41c1-a5ac-ea0d9d3e54ee.laravel.cloud)"
-        },
-        {
-            "t": "06.12.2026 15:50",
-            "m": "Power Dance: logo eklendi (www.powerapp.com.tr)"
         }
     ]
 }
