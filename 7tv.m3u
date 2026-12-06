@@ -45,11 +45,11 @@ https://tv-trtworld.medya.trt.com.tr/master.m3u8
 https://edge.taksimbilisim.com/turkhaber/bant1/playlist.m3u8
 #EXTINF:-1 tvg-chno="23" group-title="Haber",Finans Turk TV
 https://yayin30.haber100.com/live/finansturk/playlist.m3u8
-#EXTINF:-1 tvg-chno="24" group-title="Haber",Haber61 TV
+#EXTINF:-1 tvg-chno="24" tvg-logo="https://www.haber61.net/uploads/settings/2026/03/logo-1773139364.png-EzlLPF3p.png" group-title="Haber",Haber61 TV
 https://cdn-haber61tv.yayin.com.tr/haber61tv/smil:haber61tv.smil/index.m3u8
-#EXTINF:-1 tvg-chno="25" group-title="Haber",DHA
+#EXTINF:-1 tvg-chno="25" tvg-logo="https://static.dha.com.tr/favicon/favicon.png?v=azure-185" group-title="Haber",DHA
 https://603c568fccdf5.streamlock.net/live/dhaweb1_C5efC/playlist.m3u8
-#EXTINF:-1 tvg-chno="26" group-title="Haber",TBMM TV
+#EXTINF:-1 tvg-chno="26" tvg-logo="https://tv.tbmm.gov.tr/favicon/180x180.png" group-title="Haber",TBMM TV
 https://meclistv-live.ercdn.net/meclistv/meclistv.m3u8
 #EXTINF:-1 tvg-chno="27" tvg-logo="https://www.trt2.com.tr/images/icons/apple-touch-icon.png" group-title="Ulusal",TRT 2
 https://tv-trt2.medya.trt.com.tr/master.m3u8
@@ -81,7 +81,7 @@ https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e.m3u8
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/a2tv/a2tv.m3u8
 #EXTINF:-1 tvg-chno="41" tvg-logo="https://cdn-s.pr.trt.com.tr/trtspor/public/svg/logo-trtspor.svg" group-title="Spor",TRT Spor
 https://tv-trtspor1.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-chno="42" group-title="Spor",TRT 3
+#EXTINF:-1 tvg-chno="42" tvg-logo="https://cdn-s.pr.trt.com.tr/trtspor/public/svg/logo-trtspor.svg" group-title="Spor",TRT 3
 https://tv-trt3.live.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-chno="43" tvg-logo="https://iaspr.tmgrup.com.tr/site/v2/i/aspor_logo320x60.jpg" group-title="Spor",A Spor
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8
@@ -97,11 +97,11 @@ https://tjktv-live.tjk.org/taytv/taytv_480p.m3u8
 https://www.youtube.com/channel/UCPFtGDPa6BkaJJJpvmQazIA/live
 #EXTINF:-1 tvg-chno="49" group-title="Ulusal",TV4
 https://tv4-live.lg.mncdn.com/tv4_turkmedya/live_1080p3000000kbps/index.m3u8
-#EXTINF:-1 tvg-chno="50" group-title="Çocuk",TRT Çocuk
+#EXTINF:-1 tvg-chno="50" tvg-logo="https://www.trtcocuk.net.tr/favicon/apple-touch-icon.png" group-title="Çocuk",TRT Çocuk
 https://tv-trtcocuk.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-chno="51" tvg-logo="https://i.tmgrup.com.tr/mnka/cocuk/site/v1/i/apple-touch-icon.png" group-title="Çocuk",Minika Çocuk
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk.m3u8
-#EXTINF:-1 tvg-chno="52" group-title="Çocuk",TRT Diyanet Çocuk
+#EXTINF:-1 tvg-chno="52" tvg-logo="https://www.trtdiyanetcocuk.net.tr/poster.jpg" group-title="Çocuk",TRT Diyanet Çocuk
 https://tv-trtdiyanetcocuk.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-chno="53" tvg-logo="https://i.tmgrup.com.tr/mnka/cocuk/site/v1/i/apple-touch-icon.png" group-title="Çocuk",Minika Go
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago.m3u8
@@ -121,7 +121,7 @@ https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8
 https://b01c02nl.mediatriple.net/videoonlylive/mtsxxkzwwuqtglive/broadcast_5fe462afc6a0e.smil/playlist.m3u8
 #EXTINF:-1 tvg-chno="61" group-title="Belgesel",Çiftçi TV
 https://live.artidijitalmedya.com/artidijital_ciftcitv/ciftcitv/playlist.m3u8
-#EXTINF:-1 tvg-chno="62" group-title="Müzik",TRT Müzik
+#EXTINF:-1 tvg-chno="62" tvg-logo="https://www.trtmuzik.net.tr/icons/apple-icon.png" group-title="Müzik",TRT Müzik
 https://tv-trtmuzik.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-chno="63" group-title="Müzik",Dream Türk
 https://live.duhnet.tv/S2/HLS_LIVE/dreamturknp/playlist.m3u8
@@ -135,13 +135,13 @@ https://dogus-live.daioncdn.net/kralpoptv/playlist.m3u8
 https://live.artidijitalmedya.com/artidijital_sat7turk/sat7turk/playlist.m3u8
 #EXTINF:-1 tvg-chno="68" group-title="Müzik",Number 1 Aşk
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e18f9cea15_1/playlist.m3u8
-#EXTINF:-1 tvg-chno="69" group-title="Müzik",Number 1 Damar
+#EXTINF:-1 tvg-chno="69" tvg-logo="https://www.numberone.com.tr/wp-content/uploads/2015/11/cropped-logo-e1454574774772-180x180.jpg" group-title="Müzik",Number 1 Damar
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e198784bdc_1/playlist.m3u8
-#EXTINF:-1 tvg-chno="70" group-title="Müzik",Number 1 Dance
+#EXTINF:-1 tvg-chno="70" tvg-logo="https://www.numberone.com.tr/wp-content/uploads/2015/11/cropped-logo-e1454574774772-180x180.jpg" group-title="Müzik",Number 1 Dance
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e2aa8acf44_1/playlist.m3u8
-#EXTINF:-1 tvg-chno="71" group-title="Müzik",Number 1 TV
+#EXTINF:-1 tvg-chno="71" tvg-logo="https://www.numberone.com.tr/wp-content/uploads/2015/11/cropped-logo-e1454574774772-180x180.jpg" group-title="Müzik",Number 1 TV
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e17cd59e8b.smil/playlist.m3u8
-#EXTINF:-1 tvg-chno="72" group-title="Müzik",Power Dance
+#EXTINF:-1 tvg-chno="72" tvg-logo="https://www.powerapp.com.tr/i/favicov2/apple-icon-57x57.png?v=1052" group-title="Müzik",Power Dance
 https://livetv.powerapp.com.tr/dance/dance.smil/playlist.m3u8
 #EXTINF:-1 tvg-chno="73" group-title="Müzik",Power Love
 https://livetv.powerapp.com.tr/plove/love.smil/playlist.m3u8
