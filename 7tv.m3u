@@ -267,6 +267,8 @@ https://edge.taksimbilisim.com/ftvturk/bant1/playlist.m3u8
 https://mediaserver1.castpin.com/hls/kayitv/index.m3u8
 #EXTINF:-1 tvg-chno="134" group-title="Diğer",Life TV
 https://live.artidijitalmedya.com/artidijital_lifetv/lifetv/playlist.m3u8
+#EXTINF:-1 tvg-chno="135" group-title="Diğer",MTürk TV
+https://edge2.taksimbilisim.com/muglaturk/bant1/chunks.m3u8
 #EXTINF:-1 tvg-chno="136" group-title="Diğer",Tempo TV
 https://live.artidijitalmedya.com/artidijital_tempotv/tempotv/playlist.m3u8
 #EXTINF:-1 tvg-chno="137" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_kKB21USxEgVZCcJsgoXGh1qx1DQgSgfn6hz3r-1HDv9dI=s160-c-k-c0x00ffffff-no-rj" group-title="Yeşilçam",Gülşah Film
