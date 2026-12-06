@@ -1,5 +1,5 @@
 {
-    "guncelleme": "06.12.2026 03:11",
+    "guncelleme": "06.12.2026 03:17",
     "sevenAi": "çalışıyor",
     "kanal": {
         "yayinda": 138,
@@ -13,10 +13,46 @@
     "son24": {
         "duzeltilen": 18,
         "yeni": 623,
-        "bolum": 168,
+        "bolum": 177,
         "logo": 40
     },
     "olaylar": [
+        {
+            "t": "06.12.2026 03:16",
+            "m": "Dizi “Benden Söylemesi”: 1 çalışmayan bölüm listeden çıkarıldı"
+        },
+        {
+            "t": "06.12.2026 03:16",
+            "m": "Dizi “Kördüğüm”: 1 çalışmayan bölüm listeden çıkarıldı"
+        },
+        {
+            "t": "06.12.2026 03:16",
+            "m": "Dizi “Aşk Yalanı Sever”: 1 çalışmayan bölüm listeden çıkarıldı"
+        },
+        {
+            "t": "06.12.2026 03:16",
+            "m": "Dizi “Kaybolan Çiçekler”: 1 çalışmayan bölüm listeden çıkarıldı"
+        },
+        {
+            "t": "06.12.2026 03:16",
+            "m": "Dizi “Savaşçı”: 4 çalışmayan bölüm listeden çıkarıldı"
+        },
+        {
+            "t": "06.12.2026 03:16",
+            "m": "Dizi “Deli Gönül”: 1 çalışmayan bölüm listeden çıkarıldı"
+        },
+        {
+            "t": "06.12.2026 03:16",
+            "m": "Dizi “Bizim Hikaye”: 2 çalışmayan bölüm listeden çıkarıldı"
+        },
+        {
+            "t": "06.12.2026 03:16",
+            "m": "Dizi “Yasak Elma”: 3 çalışmayan bölüm listeden çıkarıldı"
+        },
+        {
+            "t": "06.12.2026 03:16",
+            "m": "Dizi “4N1K İlk Aşk”: 2 çalışmayan bölüm listeden çıkarıldı"
+        },
         {
             "t": "06.12.2026 02:13",
             "m": "Dizi “4N1K Yeni Başlangıçlar”: 1 çalışmayan bölüm listeden çıkarıldı"
@@ -40,42 +76,6 @@
         {
             "t": "06.12.2026 02:13",
             "m": "Dizi “Bay Yanlış”: 104 çalışmayan bölüm listeden çıkarıldı"
-        },
-        {
-            "t": "06.12.2026 02:13",
-            "m": "Dizi “Bay Yanlış”: oynatılabilen bölüm kalmadı, uygulamadan gizlendi"
-        },
-        {
-            "t": "06.12.2026 02:13",
-            "m": "Dizi “Kefaret”: 1 çalışmayan bölüm listeden çıkarıldı"
-        },
-        {
-            "t": "06.12.2026 02:13",
-            "m": "Dizi “Hepsi Benim”: 2 çalışmayan bölüm listeden çıkarıldı"
-        },
-        {
-            "t": "06.12.2026 02:13",
-            "m": "Dizi “Son Yaz”: 1 çalışmayan bölüm listeden çıkarıldı"
-        },
-        {
-            "t": "06.12.2026 02:13",
-            "m": "Dizi “Kadının Eseri”: 13 çalışmayan bölüm listeden çıkarıldı"
-        },
-        {
-            "t": "06.12.2026 02:13",
-            "m": "Dizi “Aşk Mantık İntikam”: 1 çalışmayan bölüm listeden çıkarıldı"
-        },
-        {
-            "t": "06.12.2026 02:12",
-            "m": "Dizi “Elbet Bir Gün”: 1 çalışmayan bölüm listeden çıkarıldı"
-        },
-        {
-            "t": "06.12.2026 02:12",
-            "m": "Dizi “Kanunsuz Topraklar”: 3 çalışmayan bölüm listeden çıkarıldı"
-        },
-        {
-            "t": "06.12.2026 02:12",
-            "m": "Dizi “Elkızı”: 2 çalışmayan bölüm listeden çıkarıldı"
         }
     ]
 }
