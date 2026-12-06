@@ -1,9 +1,9 @@
 {
-    "guncelleme": "06.12.2026 16:25",
+    "guncelleme": "06.12.2026 16:32",
     "sevenAi": "çalışıyor",
     "kanal": {
         "yayinda": 139,
-        "calisan": 139,
+        "calisan": 138,
         "gizli": 0
     },
     "arsiv": {
@@ -13,10 +13,18 @@
     "son24": {
         "duzeltilen": 27,
         "yeni": 0,
-        "bolum": 156,
-        "logo": 36
+        "bolum": 153,
+        "logo": 38
     },
     "olaylar": [
+        {
+            "t": "06.12.2026 16:30",
+            "m": "Kanal 23: logo eklendi (www.kanal23.com)"
+        },
+        {
+            "t": "06.12.2026 16:30",
+            "m": "Kanal 26: logo eklendi (kanal26.tv)"
+        },
         {
             "t": "06.12.2026 16:15",
             "m": "Kanal 12: logo eklendi (kanal12.net)"
@@ -68,14 +76,6 @@
         {
             "t": "06.12.2026 15:50",
             "m": "Number 1 Damar: logo eklendi (www.numberone.com.tr)"
-        },
-        {
-            "t": "06.12.2026 15:50",
-            "m": "TRT Müzik: logo eklendi (www.trtmuzik.net.tr)"
-        },
-        {
-            "t": "06.12.2026 15:50",
-            "m": "TRT Diyanet Çocuk: logo eklendi (www.trtdiyanetcocuk.net.tr)"
         }
     ]
 }
