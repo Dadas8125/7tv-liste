@@ -1,5 +1,5 @@
 {
-    "guncelleme": "06.12.2026 16:06",
+    "guncelleme": "06.12.2026 16:18",
     "sevenAi": "çalışıyor",
     "kanal": {
         "yayinda": 139,
@@ -13,10 +13,46 @@
     "son24": {
         "duzeltilen": 27,
         "yeni": 0,
-        "bolum": 160,
-        "logo": 29
+        "bolum": 157,
+        "logo": 36
     },
     "olaylar": [
+        {
+            "t": "06.12.2026 16:15",
+            "m": "Kanal 12: logo eklendi (kanal12.net)"
+        },
+        {
+            "t": "06.12.2026 16:15",
+            "m": "TV 42: logo eklendi (www.tv42haber.com)"
+        },
+        {
+            "t": "06.12.2026 16:15",
+            "m": "Van 65 TV: logo eklendi (van65tv.com)"
+        },
+        {
+            "t": "06.12.2026 16:15",
+            "m": "Edessa TV: logo eklendi (www.edessatv.com)"
+        },
+        {
+            "t": "06.12.2026 16:15",
+            "m": "Power Türk Taptaze: logo eklendi (www.powerapp.com.tr)"
+        },
+        {
+            "t": "06.12.2026 16:15",
+            "m": "Power Türk Slow: logo eklendi (www.powerapp.com.tr)"
+        },
+        {
+            "t": "06.12.2026 16:15",
+            "m": "Power Türk Akustik: logo eklendi (www.powerapp.com.tr)"
+        },
+        {
+            "t": "06.12.2026 16:15",
+            "m": "Power TV: logo eklendi (www.powerapp.com.tr)"
+        },
+        {
+            "t": "06.12.2026 16:15",
+            "m": "Dost TV: logo eklendi (fls-a2be578f-5b0c-41c1-a5ac-ea0d9d3e54ee.laravel.cloud)"
+        },
         {
             "t": "06.12.2026 15:50",
             "m": "Power Dance: logo eklendi (www.powerapp.com.tr)"
@@ -40,42 +76,6 @@
         {
             "t": "06.12.2026 15:50",
             "m": "TRT Diyanet Çocuk: logo eklendi (www.trtdiyanetcocuk.net.tr)"
-        },
-        {
-            "t": "06.12.2026 15:50",
-            "m": "TRT Çocuk: logo eklendi (www.trtcocuk.net.tr)"
-        },
-        {
-            "t": "06.12.2026 15:50",
-            "m": "TRT 3: logo eklendi (cdn-s.pr.trt.com.tr)"
-        },
-        {
-            "t": "06.12.2026 15:50",
-            "m": "TBMM TV: logo eklendi (tv.tbmm.gov.tr)"
-        },
-        {
-            "t": "06.12.2026 15:50",
-            "m": "DHA: logo eklendi (static.dha.com.tr)"
-        },
-        {
-            "t": "06.12.2026 15:50",
-            "m": "Haber61 TV: logo eklendi (www.haber61.net)"
-        },
-        {
-            "t": "06.12.2026 13:50",
-            "m": "MTürk TV: yayın geri geldi, kanal tekrar açıldı"
-        },
-        {
-            "t": "06.12.2026 13:40",
-            "m": "HT Spor: yeni link kanalın sitesinden alındı (ciner-live.ercdn.net)"
-        },
-        {
-            "t": "06.12.2026 05:26",
-            "m": "Dizi “İtiraf Et | TV8”: 32 çalışmayan bölüm listeden çıkarıldı"
-        },
-        {
-            "t": "06.12.2026 05:26",
-            "m": "Dizi “İlk Buluşma”: 1 çalışmayan bölüm listeden çıkarıldı"
         }
     ]
 }
