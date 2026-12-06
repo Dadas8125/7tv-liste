@@ -213,9 +213,9 @@ https://edge2.taksimbilisim.com/kanal32/bant1/chunks.m3u8
 http://canli.tvden.com.tr/hls/live.m3u8
 #EXTINF:-1 tvg-chno="108" tvg-logo="https://patitv.com.tr/wp-content/uploads/2026/10/PATI-TV-LOGO.png" group-title="Yerel",Pati TV
 https://patitv.radyotelekomtv.com:3958/live/patitvlive.m3u8
-#EXTINF:-1 tvg-chno="109" group-title="Ulusal",Show Turk
+#EXTINF:-1 tvg-chno="109" tvg-logo="https://www.showturk.com.tr/scripts/assets/dist/images/logo.svg" group-title="Ulusal",Show Turk
 https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showturk/showturk.m3u8
-#EXTINF:-1 tvg-chno="110" group-title="Ulusal",Euro D
+#EXTINF:-1 tvg-chno="110" tvg-logo="https://eurod.kanald.com.tr/assets/img/apple-touch-icon.png" group-title="Ulusal",Euro D
 https://live.duhnet.tv/S2/HLS_LIVE/eurodnp/playlist.m3u8
 #EXTINF:-1 tvg-chno="111" group-title="Ulusal",ES TV
 https://live.artidijitalmedya.com/artidijital_estv/estv/playlist.m3u8
