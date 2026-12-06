@@ -1,22 +1,26 @@
 {
-    "guncelleme": "06.12.2026 17:21",
+    "guncelleme": "06.12.2026 17:30",
     "sevenAi": "çalışıyor",
     "kanal": {
-        "yayinda": 139,
+        "yayinda": 138,
         "calisan": 138,
-        "gizli": 0
+        "gizli": 1
     },
     "arsiv": {
         "film": 792,
         "dizi": 340
     },
     "son24": {
-        "duzeltilen": 27,
+        "duzeltilen": 28,
         "yeni": 0,
         "bolum": 151,
         "logo": 38
     },
     "olaylar": [
+        {
+            "t": "06.12.2026 17:25",
+            "m": "Düzce Tv: 3 kontroldür çalışmıyor, uygulamadan geçici olarak gizlendi (düzelince kendiliğinden açılır)"
+        },
         {
             "t": "06.12.2026 16:30",
             "m": "Kanal 23: logo eklendi (www.kanal23.com)"
@@ -72,10 +76,6 @@
         {
             "t": "06.12.2026 15:50",
             "m": "Number 1 Dance: logo eklendi (www.numberone.com.tr)"
-        },
-        {
-            "t": "06.12.2026 15:50",
-            "m": "Number 1 Damar: logo eklendi (www.numberone.com.tr)"
         }
     ]
 }
