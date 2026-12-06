@@ -1,5 +1,5 @@
 {
-    "guncelleme": "06.12.2026 15:46",
+    "guncelleme": "06.12.2026 15:51",
     "sevenAi": "çalışıyor",
     "kanal": {
         "yayinda": 139,
@@ -13,10 +13,54 @@
     "son24": {
         "duzeltilen": 27,
         "yeni": 0,
-        "bolum": 166,
-        "logo": 18
+        "bolum": 160,
+        "logo": 29
     },
     "olaylar": [
+        {
+            "t": "06.12.2026 15:50",
+            "m": "Power Dance: logo eklendi (www.powerapp.com.tr)"
+        },
+        {
+            "t": "06.12.2026 15:50",
+            "m": "Number 1 TV: logo eklendi (www.numberone.com.tr)"
+        },
+        {
+            "t": "06.12.2026 15:50",
+            "m": "Number 1 Dance: logo eklendi (www.numberone.com.tr)"
+        },
+        {
+            "t": "06.12.2026 15:50",
+            "m": "Number 1 Damar: logo eklendi (www.numberone.com.tr)"
+        },
+        {
+            "t": "06.12.2026 15:50",
+            "m": "TRT Müzik: logo eklendi (www.trtmuzik.net.tr)"
+        },
+        {
+            "t": "06.12.2026 15:50",
+            "m": "TRT Diyanet Çocuk: logo eklendi (www.trtdiyanetcocuk.net.tr)"
+        },
+        {
+            "t": "06.12.2026 15:50",
+            "m": "TRT Çocuk: logo eklendi (www.trtcocuk.net.tr)"
+        },
+        {
+            "t": "06.12.2026 15:50",
+            "m": "TRT 3: logo eklendi (cdn-s.pr.trt.com.tr)"
+        },
+        {
+            "t": "06.12.2026 15:50",
+            "m": "TBMM TV: logo eklendi (tv.tbmm.gov.tr)"
+        },
+        {
+            "t": "06.12.2026 15:50",
+            "m": "DHA: logo eklendi (static.dha.com.tr)"
+        },
+        {
+            "t": "06.12.2026 15:50",
+            "m": "Haber61 TV: logo eklendi (www.haber61.net)"
+        },
         {
             "t": "06.12.2026 13:50",
             "m": "MTürk TV: yayın geri geldi, kanal tekrar açıldı"
@@ -32,50 +76,6 @@
         {
             "t": "06.12.2026 05:26",
             "m": "Dizi “İlk Buluşma”: 1 çalışmayan bölüm listeden çıkarıldı"
-        },
-        {
-            "t": "06.12.2026 05:26",
-            "m": "Dizi “Dostumun Dünyası”: 1 çalışmayan bölüm listeden çıkarıldı"
-        },
-        {
-            "t": "06.12.2026 05:26",
-            "m": "Dizi “İyilik”: 2 çalışmayan bölüm listeden çıkarıldı"
-        },
-        {
-            "t": "06.12.2026 05:26",
-            "m": "Dizi “Anne”: 6 çalışmayan bölüm listeden çıkarıldı"
-        },
-        {
-            "t": "06.12.2026 05:26",
-            "m": "Dizi “Zahide İle Yetiş Hayata”: 46 çalışmayan bölüm listeden çıkarıldı"
-        },
-        {
-            "t": "06.12.2026 05:26",
-            "m": "Dizi “Zahide İle Yetiş Hayata”: oynatılabilen bölüm kalmadı, uygulamadan gizlendi"
-        },
-        {
-            "t": "06.12.2026 05:26",
-            "m": "Dizi “Kırgın Çiçekler | Bölümler”: 106 çalışmayan bölüm listeden çıkarıldı"
-        },
-        {
-            "t": "06.12.2026 05:26",
-            "m": "Dizi “DİĞER CANLI YAYINLAR”: 13 çalışmayan bölüm listeden çıkarıldı"
-        },
-        {
-            "t": "06.12.2026 04:23",
-            "m": "Dizi “Diriliş Ertuğrul | TRT 1”: 19 çalışmayan bölüm listeden çıkarıldı"
-        },
-        {
-            "t": "06.12.2026 04:23",
-            "m": "Dizi “Aile Doktoru”: 93 çalışmayan bölüm listeden çıkarıldı"
-        },
-        {
-            "t": "06.12.2026 04:23",
-            "m": "Dizi “Aile Doktoru”: oynatılabilen bölüm kalmadı, uygulamadan gizlendi"
-        },
-        {
-            "t": "06.12.2026 04:23",
-            "m": "Dizi “Maral: En Güzel Hikayem”: 7 çalışmayan bölüm listeden çıkarıldı"
         }
     ]
 }
