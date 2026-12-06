@@ -197,13 +197,13 @@ https://live.artidijitalmedya.com/artidijital_sunrtv/sunrtv/playlist.m3u8
 https://live.artidijitalmedya.com/artidijital_ertv_new/ertv/playlist.m3u8
 #EXTINF:-1 tvg-chno="99" tvg-logo="https://kanalvcomtr.teimg.com/kanalv-com-tr/images/genel/antalya-haber-kanal-v-logo-1589359197.png" group-title="Yerel",Kanal V
 https://live.artidijitalmedya.com/artidijital_kanalv/kanalv/playlist.m3u8
-#EXTINF:-1 tvg-chno="100" group-title="Yerel",Kanal 26
+#EXTINF:-1 tvg-chno="100" tvg-logo="https://kanal26.tv/wp-content/uploads/2023/07/logos.png" group-title="Yerel",Kanal 26
 https://live.artidijitalmedya.com/artidijital_kanal26/kanal26/playlist.m3u8
 #EXTINF:-1 tvg-chno="101" tvg-logo="https://kocaelitvcomtr.teimg.com/kocaelitv-com-tr/uploads/2025/09/kocaeli-tv-logo.svg" group-title="Yerel",Kocaeli TV
 https://edge.taksimbilisim.com/kocaelitv/bant1/playlist.m3u8
 #EXTINF:-1 tvg-chno="102" group-title="Yerel",Kanal Fırat
 https://live.artidijitalmedya.com/artidijital_kanalfirat/kanalfirat/playlist.m3u8
-#EXTINF:-1 tvg-chno="103" group-title="Yerel",Kanal 23
+#EXTINF:-1 tvg-chno="103" tvg-logo="https://www.kanal23.com/images/ico/apple-touch-icon.png" group-title="Yerel",Kanal 23
 https://cdn-kanal23.yayin.com.tr/kanal23/index.m3u8
 #EXTINF:-1 tvg-chno="104" group-title="Yerel",Kanal 58
 https://live.artidijitalmedya.com/artidijital_kanal58/kanal58/playlist.m3u8
