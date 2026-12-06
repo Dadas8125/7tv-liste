@@ -1,5 +1,5 @@
 {
-    "guncelleme": "06.12.2026 17:30",
+    "guncelleme": "06.12.2026 17:36",
     "sevenAi": "çalışıyor",
     "kanal": {
         "yayinda": 138,
@@ -14,9 +14,17 @@
         "duzeltilen": 28,
         "yeni": 0,
         "bolum": 151,
-        "logo": 38
+        "logo": 39
     },
     "olaylar": [
+        {
+            "t": "06.12.2026 17:36",
+            "m": "Pati TV: logo eklendi (patitv.com.tr)"
+        },
+        {
+            "t": "06.12.2026 17:35",
+            "m": "TV Den: logo eklendi (www.aydindenge.com.tr)"
+        },
         {
             "t": "06.12.2026 17:25",
             "m": "Düzce Tv: 3 kontroldür çalışmıyor, uygulamadan geçici olarak gizlendi (düzelince kendiliğinden açılır)"
@@ -68,14 +76,6 @@
         {
             "t": "06.12.2026 15:50",
             "m": "Power Dance: logo eklendi (www.powerapp.com.tr)"
-        },
-        {
-            "t": "06.12.2026 15:50",
-            "m": "Number 1 TV: logo eklendi (www.numberone.com.tr)"
-        },
-        {
-            "t": "06.12.2026 15:50",
-            "m": "Number 1 Dance: logo eklendi (www.numberone.com.tr)"
         }
     ]
 }
